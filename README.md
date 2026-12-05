@@ -47,12 +47,12 @@ Total: **54,004** lines of code across **805** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 11 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-05 | 3 | 22 | 2 | 0 | 0 | 24 |
-| 90d | 2026-09-05 | 5 | 35 | 2 | 0 | 0 | 36 |
-| last180d | 2026-06-07 | 5 | 56 | 2 | 0 | 0 | 56 |
-| 360d | 2025-12-09 | 6 | 75 | 2 | 1 | 0 | 77 |
-| last720d | 2024-12-14 | 14 | 131 | 2 | 2 | 0 | 140 |
+| 30d | 2026-11-05 | 2 | 11 | 2 | 0 | 0 | 11 |
+| last60d | 2026-10-06 | 3 | 22 | 2 | 0 | 0 | 24 |
+| 90d | 2026-09-06 | 5 | 35 | 2 | 0 | 0 | 36 |
+| last180d | 2026-06-08 | 5 | 56 | 2 | 0 | 0 | 56 |
+| 360d | 2025-12-10 | 6 | 75 | 2 | 1 | 0 | 77 |
+| last720d | 2024-12-15 | 14 | 131 | 2 | 2 | 0 | 140 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:55:17Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:25:44Z._
