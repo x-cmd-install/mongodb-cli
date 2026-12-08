@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 996,
       "digest": "sha256:8b1aed73466c819399fd6329843b375caab18f2e1fc207b0e10c61bdfd50d7ea",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-03T13:24:20Z",
       "updated_at": "2026-12-03T13:24:20Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/checksums.txt"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10676242,
       "digest": "sha256:d0e441f2474fffb16255774b2842e6819da375e829aea9a3821e7ea877fb37f7",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-03T13:24:15Z",
       "updated_at": "2026-12-03T13:24:16Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10704322,
       "digest": "sha256:04718e2b51078c14307aace2f56a296e97dbbc3e3527c26d3cb8bf733452a1fb",
-      "download_count": 24,
+      "download_count": 90,
       "created_at": "2026-12-03T13:24:10Z",
       "updated_at": "2026-12-03T13:24:11Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.tar.gz"
