@@ -47,12 +47,12 @@ Total: **54,004** lines of code across **805** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 11 | 6 | 0 | 0 | 8 |
-| last60d | 2026-10-09 | 3 | 22 | 6 | 0 | 0 | 23 |
-| 90d | 2026-09-09 | 5 | 31 | 6 | 0 | 0 | 31 |
-| last180d | 2026-06-11 | 5 | 55 | 6 | 0 | 0 | 55 |
-| 360d | 2025-12-13 | 6 | 75 | 6 | 1 | 0 | 76 |
-| last720d | 2024-12-18 | 14 | 131 | 6 | 2 | 0 | 139 |
+| 30d | 2026-11-09 | 2 | 10 | 6 | 0 | 0 | 8 |
+| last60d | 2026-10-10 | 3 | 22 | 6 | 0 | 0 | 23 |
+| 90d | 2026-09-10 | 5 | 30 | 6 | 0 | 0 | 31 |
+| last180d | 2026-06-12 | 5 | 55 | 6 | 0 | 0 | 55 |
+| 360d | 2025-12-14 | 6 | 75 | 6 | 1 | 0 | 76 |
+| last720d | 2024-12-19 | 14 | 131 | 6 | 2 | 0 | 139 |
 
 ## Release assets
 
@@ -77,6 +77,15 @@ Total: **54,004** lines of code across **805** files in the top 5 languages.
 | [mongocli_2.0.12_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
 | [mongocli_2.0.12_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/mongodb-cli). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.0.12` | ✅ latest |
+| Nix unstable | `2.0.11` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +95,4 @@ Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:46:49Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:01:54Z._
