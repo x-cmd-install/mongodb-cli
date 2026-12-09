@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: mongodb-cli
+  visiblename: mongodb-cli
+  version: 2.0.3
+  origversion: null
+  status: outdated
+  summary: MongoDB CLI enable you to manage your MongoDB via ops manager and cloud manager
+  maintainers:
+    - nixpkgs.yjzaw@slmail.me
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: mongocli-bin
   binname: mongocli-bin
@@ -25,28 +36,28 @@
 - repo: chocolatey
   binname: mongodb-cli
   visiblename: MongoDB Command Line Interface
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: MongoDB CLI for Cloud Manager and Ops Manager
 - repo: chocolatey
   binname: mongodb-cli.install
   visiblename: MongoDB Command Line Interface (Install)
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: MongoDB CLI for Cloud Manager and Ops Manager
 - repo: chocolatey
   binname: mongodb-cli.portable
   visiblename: MongoDB Command Line Interface (Portable)
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: MongoDB CLI for Cloud Manager and Ops Manager
 - repo: homebrew
   srcname: mongocli
   visiblename: mongocli
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: MongoDB CLI enables you to manage your MongoDB in the Cloud
@@ -61,7 +72,7 @@
   srcname: databases/mongocli
   binname: mongocli
   visiblename: mongocli
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: Manage your MongoDB from the terminal
@@ -71,17 +82,6 @@
     - Apache-2
   categories:
     - databases
-- repo: nix_stable_25_05
-  srcname: mongodb-cli
-  visiblename: mongodb-cli
-  version: 2.0.3
-  origversion: null
-  status: outdated
-  summary: MongoDB CLI enable you to manage your MongoDB via ops manager and cloud manager
-  maintainers:
-    - nixpkgs.yjzaw@slmail.me
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: mongodb-cli
   visiblename: mongodb-cli
@@ -104,10 +104,21 @@
     - iamanaws@httpd.dev
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: mongodb-cli
   visiblename: mongodb-cli
   version: 2.0.9
+  origversion: null
+  status: outdated
+  summary: Manage your MongoDB via ops manager and cloud manager
+  maintainers:
+    - iamanaws@httpd.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: mongodb-cli
+  visiblename: mongodb-cli
+  version: 2.0.11
   origversion: null
   status: outdated
   summary: Manage your MongoDB via ops manager and cloud manager
