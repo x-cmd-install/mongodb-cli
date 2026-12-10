@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10704322,
       "digest": "sha256:04718e2b51078c14307aace2f56a296e97dbbc3e3527c26d3cb8bf733452a1fb",
-      "download_count": 123,
+      "download_count": 170,
       "created_at": "2026-12-03T13:24:10Z",
       "updated_at": "2026-12-03T13:24:11Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.tar.gz"
