@@ -32,7 +32,7 @@ x install mongodb-cli
 ## 发布
 
 - **最新版本**: `v2.0.12` (2026-12-03)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 18 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install mongodb-cli
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 131 · **开放 PR**: 6 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2857
+- **发布数**: 14 · **已合并 PR**: 135 · **开放 PR**: 2 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2861
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 10 | 6 | 0 | 0 | 8 |
-| last60d | 2026-10-10 | 3 | 22 | 6 | 0 | 0 | 23 |
-| 90d | 2026-09-10 | 5 | 30 | 6 | 0 | 0 | 31 |
-| last180d | 2026-06-12 | 5 | 55 | 6 | 0 | 0 | 55 |
-| 360d | 2025-12-14 | 6 | 75 | 6 | 1 | 0 | 76 |
-| last720d | 2024-12-19 | 14 | 131 | 6 | 2 | 0 | 139 |
+| 30d | 2026-11-10 | 2 | 10 | 2 | 0 | 0 | 12 |
+| last60d | 2026-10-11 | 3 | 26 | 2 | 0 | 0 | 27 |
+| 90d | 2026-09-11 | 5 | 34 | 2 | 0 | 0 | 35 |
+| last180d | 2026-06-13 | 5 | 59 | 2 | 0 | 0 | 59 |
+| 360d | 2025-12-15 | 6 | 79 | 2 | 1 | 0 | 80 |
+| last720d | 2024-12-20 | 14 | 135 | 2 | 2 | 0 | 143 |
 
 ## Release 资产
 
@@ -77,15 +77,6 @@ x install mongodb-cli
 | [mongocli_2.0.12_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
 | [mongocli_2.0.12_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mongodb-cli) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.12` | ✅ latest |
-| Nix unstable | `2.0.11` | ⚠️ outdated |
-
 ## 改进这些数据
 
 mongodb-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mongodb-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +86,4 @@ mongodb-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:01:55Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:15:52Z._
