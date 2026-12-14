@@ -14,11 +14,11 @@ x install mongodb-cli
 
 ## 代码洞察
 
-合计: **54,004** 行代码（覆盖前 5 种语言、共 **805** 个文件）。
+合计: **54,088** 行代码（覆盖前 5 种语言、共 **805** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 50,689 | 12,198 | 9,564 | 744 |
+| Go | 50,773 | 12,204 | 9,569 | 744 |
 | Yaml | 1,162 | 27 | 44 | 3 |
 | Sh | 735 | 487 | 249 | 30 |
 | Dockerfile | 525 | 0 | 160 | 27 |
@@ -31,8 +31,8 @@ x install mongodb-cli
 
 ## 发布
 
-- **最新版本**: `v2.0.12` (2026-12-03)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v2.0.13` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 18 个
 
 ## 流行度
@@ -41,41 +41,41 @@ x install mongodb-cli
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 135 · **开放 PR**: 2 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2861
+- **发布数**: 15 · **已合并 PR**: 136 · **开放 PR**: 2 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2862
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 9 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-14 | 3 | 25 | 2 | 0 | 0 | 26 |
-| 90d | 2026-09-14 | 5 | 34 | 2 | 0 | 0 | 29 |
-| last180d | 2026-06-16 | 5 | 58 | 2 | 0 | 0 | 59 |
-| 360d | 2025-12-18 | 6 | 78 | 2 | 1 | 0 | 80 |
-| last720d | 2024-12-23 | 14 | 135 | 2 | 2 | 0 | 143 |
+| 30d | 2026-11-14 | 2 | 9 | 2 | 0 | 0 | 10 |
+| last60d | 2026-10-15 | 4 | 26 | 2 | 0 | 0 | 27 |
+| 90d | 2026-09-15 | 6 | 31 | 2 | 0 | 0 | 30 |
+| last180d | 2026-06-17 | 6 | 59 | 2 | 0 | 0 | 60 |
+| 360d | 2025-12-19 | 7 | 79 | 2 | 1 | 0 | 81 |
+| last720d | 2024-12-24 | 15 | 136 | 2 | 2 | 0 | 144 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/checksums.txt) | 996 B | `other` |
-| [checksums.txt.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/checksums.txt.sig) | 833 B | `other` |
-| [mongocli_2.0.12_linux_arm64.deb](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.deb) | 9.1 MiB | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_arm64.deb.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.deb.sig) | 833 B | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_arm64.rpm](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.rpm) | 9.1 MiB | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_arm64.rpm.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.rpm.sig) | 833 B | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_arm64.tar.gz](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.tar.gz) | 9.1 MiB | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_arm64.tar.gz.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_arm64.tar.gz.sig) | 833 B | `native/linux/arm64` |
-| [mongocli_2.0.12_linux_x86_64.deb](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.deb) | 10.2 MiB | `native/linux/x64` |
-| [mongocli_2.0.12_linux_x86_64.deb.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.deb.sig) | 833 B | `native/linux/x64` |
-| [mongocli_2.0.12_linux_x86_64.rpm](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.rpm) | 10.2 MiB | `native/linux/x64` |
-| [mongocli_2.0.12_linux_x86_64.rpm.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.rpm.sig) | 833 B | `native/linux/x64` |
-| [mongocli_2.0.12_linux_x86_64.tar.gz](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.tar.gz) | 10.2 MiB | `native/linux/x64` |
-| [mongocli_2.0.12_linux_x86_64.tar.gz.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_linux_x86_64.tar.gz.sig) | 833 B | `native/linux/x64` |
-| [mongocli_2.0.12_macos_arm64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_macos_arm64.zip) | 9.8 MiB | `native/darwin/arm64` |
-| [mongocli_2.0.12_macos_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_macos_x86_64.zip) | 10.9 MiB | `native/darwin/x64` |
-| [mongocli_2.0.12_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
-| [mongocli_2.0.12_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.12/mongocli_2.0.12_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/checksums.txt) | 996 B | `other` |
+| [checksums.txt.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/checksums.txt.sig) | 833 B | `other` |
+| [mongocli_2.0.13_linux_arm64.deb](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.deb) | 9.1 MiB | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_arm64.deb.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.deb.sig) | 833 B | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_arm64.rpm](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.rpm) | 9.1 MiB | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_arm64.rpm.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.rpm.sig) | 833 B | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_arm64.tar.gz](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.tar.gz) | 9.1 MiB | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_arm64.tar.gz.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_arm64.tar.gz.sig) | 833 B | `native/linux/arm64` |
+| [mongocli_2.0.13_linux_x86_64.deb](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.deb) | 10.2 MiB | `native/linux/x64` |
+| [mongocli_2.0.13_linux_x86_64.deb.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.deb.sig) | 833 B | `native/linux/x64` |
+| [mongocli_2.0.13_linux_x86_64.rpm](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.rpm) | 10.2 MiB | `native/linux/x64` |
+| [mongocli_2.0.13_linux_x86_64.rpm.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.rpm.sig) | 833 B | `native/linux/x64` |
+| [mongocli_2.0.13_linux_x86_64.tar.gz](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.tar.gz) | 10.2 MiB | `native/linux/x64` |
+| [mongocli_2.0.13_linux_x86_64.tar.gz.sig](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.tar.gz.sig) | 833 B | `native/linux/x64` |
+| [mongocli_2.0.13_macos_arm64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_macos_arm64.zip) | 9.8 MiB | `native/darwin/arm64` |
+| [mongocli_2.0.13_macos_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_macos_x86_64.zip) | 10.9 MiB | `native/darwin/x64` |
+| [mongocli_2.0.13_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
+| [mongocli_2.0.13_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ mongodb-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:07:37Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T13:49:17Z._
