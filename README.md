@@ -37,7 +37,7 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10 · **Forks**: 10 · **Open issues**: 2 · **Contributors**: 44
+- **Stars**: 9 · **Forks**: 10 · **Open issues**: 2 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 9 | 4 | 0 | 0 | 10 |
-| last60d | 2026-10-17 | 4 | 26 | 4 | 0 | 0 | 27 |
-| 90d | 2026-09-17 | 6 | 30 | 4 | 0 | 0 | 30 |
-| last180d | 2026-06-19 | 6 | 59 | 4 | 0 | 0 | 60 |
-| 360d | 2025-12-21 | 7 | 79 | 4 | 1 | 0 | 81 |
-| last720d | 2024-12-26 | 15 | 136 | 4 | 2 | 0 | 144 |
+| 30d | 2026-11-17 | 2 | 9 | 4 | 0 | 0 | 10 |
+| last60d | 2026-10-18 | 4 | 26 | 4 | 0 | 0 | 27 |
+| 90d | 2026-09-18 | 5 | 30 | 4 | 0 | 0 | 30 |
+| last180d | 2026-06-20 | 6 | 59 | 4 | 0 | 0 | 60 |
+| 360d | 2025-12-22 | 7 | 79 | 4 | 1 | 0 | 81 |
+| last720d | 2024-12-27 | 15 | 136 | 4 | 2 | 0 | 144 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:13:14Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:39:23Z._
