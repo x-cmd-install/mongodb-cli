@@ -41,18 +41,18 @@ x install mongodb-cli
 
 ## 累计统计
 
-- **发布数**: 15 · **已合并 PR**: 136 · **开放 PR**: 4 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2862
+- **发布数**: 15 · **已合并 PR**: 136 · **开放 PR**: 6 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 2862
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 9 | 4 | 0 | 0 | 6 |
-| last60d | 2026-10-22 | 4 | 24 | 4 | 0 | 0 | 24 |
-| 90d | 2026-09-22 | 5 | 30 | 4 | 0 | 0 | 30 |
-| last180d | 2026-06-24 | 6 | 58 | 4 | 0 | 0 | 58 |
-| 360d | 2025-12-26 | 7 | 79 | 4 | 1 | 0 | 79 |
-| last720d | 2024-12-31 | 15 | 136 | 4 | 2 | 0 | 144 |
+| 30d | 2026-11-22 | 2 | 9 | 6 | 0 | 0 | 6 |
+| last60d | 2026-10-23 | 4 | 24 | 6 | 0 | 0 | 24 |
+| 90d | 2026-09-23 | 5 | 30 | 6 | 0 | 0 | 30 |
+| last180d | 2026-06-25 | 6 | 58 | 6 | 0 | 0 | 58 |
+| 360d | 2025-12-27 | 7 | 79 | 6 | 1 | 0 | 79 |
+| last720d | 2025-01-01 | 15 | 136 | 6 | 2 | 0 | 144 |
 
 ## Release 资产
 
@@ -77,6 +77,15 @@ x install mongodb-cli
 | [mongocli_2.0.13_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
 | [mongocli_2.0.13_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mongodb-cli) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.0.13` | ✅ latest |
+| Nix unstable | `2.0.12` | ⚠️ outdated |
+
 ## 改进这些数据
 
 mongodb-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mongodb-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +95,4 @@ mongodb-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:14:04Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:30:05Z._
