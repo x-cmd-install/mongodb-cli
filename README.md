@@ -18,7 +18,7 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 50,773 | 12,204 | 9,569 | 744 |
+| Go | 50,773 | 12,203 | 9,569 | 744 |
 | Yaml | 1,162 | 27 | 44 | 3 |
 | Sh | 735 | 487 | 249 | 30 |
 | Dockerfile | 525 | 0 | 160 | 27 |
@@ -32,27 +32,27 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.13` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-22
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 9 · **Forks**: 10 · **Open issues**: 2 · **Contributors**: 44
+- **Stars**: 9 · **Forks**: 10 · **Open issues**: 2 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 136 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 2862
+- **Releases**: 15 · **Merged PRs**: 137 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 2863
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 9 | 6 | 0 | 0 | 6 |
-| last60d | 2026-10-23 | 4 | 24 | 6 | 0 | 0 | 24 |
-| 90d | 2026-09-23 | 5 | 30 | 6 | 0 | 0 | 30 |
-| last180d | 2026-06-25 | 6 | 58 | 6 | 0 | 0 | 58 |
-| 360d | 2025-12-27 | 7 | 79 | 6 | 1 | 0 | 79 |
-| last720d | 2025-01-01 | 15 | 136 | 6 | 2 | 0 | 144 |
+| 30d | 2026-11-23 | 2 | 10 | 6 | 0 | 0 | 7 |
+| last60d | 2026-10-24 | 4 | 25 | 6 | 0 | 0 | 25 |
+| 90d | 2026-09-24 | 5 | 31 | 6 | 0 | 0 | 31 |
+| last180d | 2026-06-26 | 6 | 59 | 6 | 0 | 0 | 59 |
+| 360d | 2025-12-28 | 7 | 80 | 6 | 1 | 0 | 80 |
+| last720d | 2025-01-02 | 15 | 137 | 6 | 2 | 0 | 145 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 | [mongocli_2.0.13_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
 | [mongocli_2.0.13_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/mongodb-cli). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.0.13` | ✅ latest |
-| Nix unstable | `2.0.12` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:30:04Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:06Z._
