@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 996,
       "digest": "sha256:c25d6846133fba3741d2e2a50c6ed882df66f2cf97b2dcea20025d1bf92744b5",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-14T10:21:51Z",
       "updated_at": "2026-12-14T10:21:51Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/checksums.txt"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10713486,
       "digest": "sha256:292662b63078b52daafd69e59e52c99ab751ad9d3c3a8aefb6bf7954a109ff0a",
-      "download_count": 112,
+      "download_count": 114,
       "created_at": "2026-12-14T10:21:37Z",
       "updated_at": "2026-12-14T10:21:38Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_linux_x86_64.tar.gz"
