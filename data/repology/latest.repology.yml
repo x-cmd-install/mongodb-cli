@@ -118,11 +118,35 @@
 - repo: nix_unstable
   srcname: mongodb-cli
   visiblename: mongodb-cli
-  version: 2.0.12
+  version: 2.0.13
   origversion: null
-  status: outdated
+  status: newest
   summary: Manage your MongoDB via ops manager and cloud manager
   maintainers:
     - iamanaws@httpd.dev
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: mongocli-bin
+  binname: mongocli-bin
+  visiblename: mongocli-bin
+  version: 1.9.0
+  origversion: 1.9.0-1
+  status: legacy
+  summary: mongocli binary to deploy and manage Atlas clusters
+  maintainers:
+    - myisaak@aur
+  licenses:
+    - SSPLv1
+- repo: vaur
+  srcname: mongodb-cli-bin
+  binname: mongodb-cli-bin
+  visiblename: mongodb-cli-bin
+  version: 2.0.3
+  origversion: 2.0.3-1
+  status: outdated
+  summary: MongoDB CLI
+  maintainers:
+    - ogarcia@aur
   licenses:
     - Apache-2.0
