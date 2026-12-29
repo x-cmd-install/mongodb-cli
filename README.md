@@ -41,18 +41,18 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 137 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 2863
+- **Releases**: 15 · **Merged PRs**: 137 · **Open PRs**: 7 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 2863
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 7 | 6 | 0 | 0 | 6 |
-| last60d | 2026-10-29 | 4 | 20 | 6 | 0 | 0 | 17 |
-| 90d | 2026-09-29 | 5 | 29 | 6 | 0 | 0 | 30 |
-| last180d | 2026-07-01 | 6 | 57 | 6 | 0 | 0 | 57 |
-| 360d | 2026-01-02 | 7 | 80 | 6 | 1 | 0 | 80 |
-| last720d | 2025-01-07 | 15 | 137 | 6 | 2 | 0 | 145 |
+| 30d | 2026-11-29 | 2 | 7 | 7 | 0 | 0 | 6 |
+| last60d | 2026-10-30 | 4 | 18 | 7 | 0 | 0 | 17 |
+| 90d | 2026-09-30 | 4 | 29 | 7 | 0 | 0 | 30 |
+| last180d | 2026-07-02 | 6 | 57 | 7 | 0 | 0 | 57 |
+| 360d | 2026-01-03 | 7 | 80 | 7 | 1 | 0 | 80 |
+| last720d | 2025-01-08 | 15 | 137 | 7 | 2 | 0 | 144 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Total: **54,088** lines of code across **805** files in the top 5 languages.
 | [mongocli_2.0.13_windows_x86_64.msi](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.msi) | 10.7 MiB | `native/win/x64` |
 | [mongocli_2.0.13_windows_x86_64.zip](https://github.com/mongodb/mongodb-cli/releases/download/v2.0.13/mongocli_2.0.13_windows_x86_64.zip) | 10.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/mongodb-cli). **6** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.0.13` | ✅ latest |
-| Nix unstable | `2.0.13` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for mongodb-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:56:38Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:57Z._
